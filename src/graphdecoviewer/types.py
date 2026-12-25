@@ -19,9 +19,9 @@ LOCAL_CLIENT = ViewerMode.LOCAL | ViewerMode.CLIENT
 class Texture2D:
     """
     This is just a struct like class which holds the state of the texture which
-    for now is only the resolution and OpenGL ID but more fields my be added as
+    for now is only the resolution and OpenGL ID but more fields may be added as
     needed. It doesn't provide any methods to actually perform operations on the 
-    exture, use the OpenGL API for that. It is the responsibility of the
+    texture, use the OpenGL API for that. It is the responsibility of the
     application to update the state of the texture when and if needed.
     """
     def __init__(self):

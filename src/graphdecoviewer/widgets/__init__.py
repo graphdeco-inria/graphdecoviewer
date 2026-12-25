@@ -38,7 +38,7 @@ class Widget(ABC):
 
         Args:
             binary (bytes): Any binary data received from the client.
-            text (dict): Any text data sent received from the client
+            text (dict): Any text data received from the client
         """
     
     def client_send(self) -> tuple[Optional[bytes], Optional[dict]]:
@@ -53,7 +53,7 @@ class Widget(ABC):
 
     def client_recv(self, binary: Optional[bytes], text: Optional[dict]):
         """
-        Send widget state to the server.
+        Receive widget state from the server and update it.
 
         Args:
             binary (bytes): Any binary data to be received from the server.
