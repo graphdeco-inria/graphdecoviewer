@@ -12,9 +12,9 @@ class PerformanceMonitor(Widget):
         
         Args:
             fields: The list of passes that you want to plot.
-            add_others: Add a new field named 'Other' which accounts for remaining frame
-                        time which hasn't been measured. If it is `True` then the last
-                        field is assumed to be the total frame time.
+            add_other: Add a new field named 'Other' which accounts for remaining frame
+                       time which hasn't been measured. If it is `True` then the last
+                       field is assumed to be the total frame time.
             history: Length of history to be kept.
         """
         super().__init__(mode)
